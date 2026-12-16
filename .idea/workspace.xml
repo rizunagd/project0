@@ -4,42 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="af902d68-a765-4355-afb2-f542fd34cfed" name="Changes" comment="исправлен usecase">
-      <change afterPath="$PROJECT_DIR$/database/database.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/export/exporter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/export/run_export.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/apartment.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/invoice.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/meter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/reading.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/models/user.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/repositories/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/repositories/apartment_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/repositories/invoice_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/repositories/meter_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/repositories/reading_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/repositories/user_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security/generate_hashes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security/migrate_passwords.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security/password.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/security/view_users.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/apartment_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/auth_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/invoice_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/meter_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/reading_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/services/user_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ui/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ui/auth.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ui/helpers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ui/menus.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/database/schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/database/schema.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/er_diagram.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/diagrams/er_diagram.jpg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main.py" beforeDir="false" />
-    </list>
+    <list default="true" id="af902d68-a765-4355-afb2-f542fd34cfed" name="Changes" comment="рабочая версия" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -249,7 +214,15 @@
       <option name="project" value="LOCAL" />
       <updated>1791958855976</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="рабочая версия">
+      <option name="closed" value="true" />
+      <created>1797463014186</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1797463014186</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -276,7 +249,8 @@
     <MESSAGE value="вернул регистрацию, исправил er диаграму" />
     <MESSAGE value="добавлена папка src" />
     <MESSAGE value="исправлен usecase" />
-    <option name="LAST_COMMIT_MESSAGE" value="исправлен usecase" />
+    <MESSAGE value="рабочая версия" />
+    <option name="LAST_COMMIT_MESSAGE" value="рабочая версия" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

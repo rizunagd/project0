@@ -1,0 +1,36 @@
+- id: 1
+  number: ЛС-0001
+  address: ул. Ленина, д. 10, кв. 5
+  area: 54.3
+  owner:
+    id: 1
+    full_name: Иванов Иван Иванович
+    passport: 4501 123456
+    role: resident
+- id: 2
+  number: ЛС-0002
+  address: ул. Ленина, д. 10, кв. 6
+  area: 62.1
+  owner:
+    id: 2
+    full_name: Петров Пётр Петрович
+    passport: 4502 654321
+    role: resident
+- id: 3
+  number: ЛС-0003
+  address: ул. Мира, д. 3, кв. 12
+  area: 48.7
+  owner:
+    id: 3
+    full_name: Сидорова Анна Сергеевна
+    passport: 4503 111222
+    role: resident
+- id: 7
+  number: ЛС-916381234
+  address: ул Минина 6 кв 92
+  area: 87.0
+  owner:
+    id: 9
+    full_name: Агцвгшцч Щцтфрсрф Шивйрийф
+    passport: '8213277218'
+    role: resident

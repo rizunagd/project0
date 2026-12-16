@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<apartments>
+  <apartment>
+    <id>1</id>
+    <number>ЛС-0001</number>
+    <address>ул. Ленина, д. 10, кв. 5</address>
+    <area>54.3</area>
+    <owner>
+      <id>1</id>
+      <full_name>Иванов Иван Иванович</full_name>
+      <passport>4501 123456</passport>
+      <role>resident</role>
+    </owner>
+  </apartment>
+  <apartment>
+    <id>2</id>
+    <number>ЛС-0002</number>
+    <address>ул. Ленина, д. 10, кв. 6</address>
+    <area>62.1</area>
+    <owner>
+      <id>2</id>
+      <full_name>Петров Пётр Петрович</full_name>
+      <passport>4502 654321</passport>
+      <role>resident</role>
+    </owner>
+  </apartment>
+  <apartment>
+    <id>3</id>
+    <number>ЛС-0003</number>
+    <address>ул. Мира, д. 3, кв. 12</address>
+    <area>48.7</area>
+    <owner>
+      <id>3</id>
+      <full_name>Сидорова Анна Сергеевна</full_name>
+      <passport>4503 111222</passport>
+      <role>resident</role>
+    </owner>
+  </apartment>
+  <apartment>
+    <id>7</id>
+    <number>ЛС-916381234</number>
+    <address>ул Минина 6 кв 92</address>
+    <area>87.0</area>
+    <owner>
+      <id>9</id>
+      <full_name>Агцвгшцч Щцтфрсрф Шивйрийф</full_name>
+      <passport>8213277218</passport>
+      <role>resident</role>
+    </owner>
+  </apartment>
+</apartments>
