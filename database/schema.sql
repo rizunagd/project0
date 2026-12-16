@@ -1,6 +1,6 @@
 PRAGMA foreign_keys = ON;
 
-CREATE TABLE user (
+CREATE TABLE IF NOT EXISTS user (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     full_name TEXT NOT NULL,
     passport TEXT NOT NULL UNIQUE,
@@ -10,7 +10,7 @@ CREATE TABLE user (
     role TEXT NOT NULL DEFAULT 'resident'
 );
 
-CREATE TABLE apartment (
+CREATE TABLE IF NOT EXISTS apartment (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     number TEXT NOT NULL UNIQUE,
     address TEXT NOT NULL,
@@ -19,7 +19,7 @@ CREATE TABLE apartment (
     FOREIGN KEY (user_id) REFERENCES user(id)
 );
 
-CREATE TABLE meter (
+CREATE TABLE IF NOT EXISTS meter (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     serial_number TEXT NOT NULL UNIQUE,
     type TEXT NOT NULL,
@@ -28,7 +28,7 @@ CREATE TABLE meter (
     FOREIGN KEY (apartment_id) REFERENCES apartment(id)
 );
 
-CREATE TABLE reading (
+CREATE TABLE IF NOT EXISTS reading (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     meter_id INTEGER NOT NULL,
     value REAL NOT NULL,
@@ -36,7 +36,7 @@ CREATE TABLE reading (
     FOREIGN KEY (meter_id) REFERENCES meter(id)
 );
 
-CREATE TABLE invoice (
+CREATE TABLE IF NOT EXISTS invoice (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     apartment_id INTEGER NOT NULL,
     period TEXT NOT NULL,

@@ -4,14 +4,53 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="af902d68-a765-4355-afb2-f542fd34cfed" name="Changes" comment="добавлена папка src">
-      <change beforePath="$PROJECT_DIR$/docs/UseCase.plantuml" beforeDir="false" afterPath="$PROJECT_DIR$/docs/UseCase.plantuml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/UseCase.png" beforeDir="false" afterPath="$PROJECT_DIR$/docs/UseCase.png" afterDir="false" />
+    <list default="true" id="af902d68-a765-4355-afb2-f542fd34cfed" name="Changes" comment="исправлен usecase">
+      <change afterPath="$PROJECT_DIR$/database/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/export/exporter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/export/run_export.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/apartment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/invoice.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/meter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/reading.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/apartment_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/invoice_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/meter_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/reading_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/user_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/security/generate_hashes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/security/migrate_passwords.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/security/password.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/security/view_users.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/apartment_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/auth_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/invoice_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/meter_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/reading_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/helpers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ui/menus.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/database/schema.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/diagrams/er_diagram.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/diagrams/er_diagram.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
@@ -44,26 +83,60 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "test-branch",
-    "last_opened_file_path": "C:/Users/rizun/PycharmProjects/PythonProject/docs",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;test-branch&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/rizun/PycharmProjects/PythonProject/ui&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\docs" />
-      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\diagrams" />
-      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\database" />
+      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\ui" />
+      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\services" />
+      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\repositories" />
+      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\security" />
+      <recent name="C:\Users\rizun\PycharmProjects\PythonProject" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\security" />
+      <recent name="C:\Users\rizun\PycharmProjects\PythonProject\src\UK_App" />
       <recent name="C:\Users\rizun\PycharmProjects\PythonProject\src" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -168,7 +241,15 @@
       <option name="project" value="LOCAL" />
       <updated>1791958448095</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="исправлен usecase">
+      <option name="closed" value="true" />
+      <created>1791958855976</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1791958855976</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -194,6 +275,29 @@
     <MESSAGE value="добавлена er диаграма, база данных schema.sql и тестовые данные seed.sql" />
     <MESSAGE value="вернул регистрацию, исправил er диаграму" />
     <MESSAGE value="добавлена папка src" />
-    <option name="LAST_COMMIT_MESSAGE" value="добавлена папка src" />
+    <MESSAGE value="исправлен usecase" />
+    <option name="LAST_COMMIT_MESSAGE" value="исправлен usecase" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/repositories/invoice_repository.py</url>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/ui/menus.py</url>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/repositories/apartment_repository.py</url>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/repositories/reading_repository.py</url>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
